@@ -1,0 +1,812 @@
+{
+ "asset": "env_alley_components_atlas",
+ "note": "slice name = sprite/layer; offsets give each layer's position inside its original canvas",
+ "slices": [
+  {
+   "name": "alley_far/sky",
+   "x": 0,
+   "y": 0,
+   "w": 448,
+   "h": 180,
+   "orig": {
+    "x": 0,
+    "y": 0,
+    "w": 448,
+    "h": 180
+   }
+  },
+  {
+   "name": "alley_midfar/wall_blocks",
+   "x": 449,
+   "y": 0,
+   "w": 512,
+   "h": 172,
+   "orig": {
+    "x": 0,
+    "y": 8,
+    "w": 512,
+    "h": 172
+   }
+  },
+  {
+   "name": "alley_midfar/pipes",
+   "x": 0,
+   "y": 181,
+   "w": 480,
+   "h": 130,
+   "orig": {
+    "x": 24,
+    "y": 10,
+    "w": 480,
+    "h": 130
+   }
+  },
+  {
+   "name": "alley_midfar/wall_sun",
+   "x": 481,
+   "y": 181,
+   "w": 512,
+   "h": 120,
+   "orig": {
+    "x": 0,
+    "y": 10,
+    "w": 512,
+    "h": 120
+   }
+  },
+  {
+   "name": "alley_far/far_towers",
+   "x": 0,
+   "y": 312,
+   "w": 448,
+   "h": 116,
+   "orig": {
+    "x": 0,
+    "y": 64,
+    "w": 448,
+    "h": 116
+   }
+  },
+  {
+   "name": "alley_midfar/wall_shade",
+   "x": 449,
+   "y": 312,
+   "w": 512,
+   "h": 116,
+   "orig": {
+    "x": 0,
+    "y": 64,
+    "w": 512,
+    "h": 116
+   }
+  },
+  {
+   "name": "alley_play/power_pole",
+   "x": 962,
+   "y": 312,
+   "w": 41,
+   "h": 116,
+   "orig": {
+    "x": 428,
+    "y": 24,
+    "w": 41,
+    "h": 116
+   }
+  },
+  {
+   "name": "alley_midfar/windows_dim",
+   "x": 0,
+   "y": 429,
+   "w": 496,
+   "h": 112,
+   "orig": {
+    "x": 3,
+    "y": 19,
+    "w": 496,
+    "h": 112
+   }
+  },
+  {
+   "name": "alley_near/dust_motes",
+   "x": 497,
+   "y": 429,
+   "w": 635,
+   "h": 101,
+   "orig": {
+    "x": 35,
+    "y": 28,
+    "w": 635,
+    "h": 101
+   }
+  },
+  {
+   "name": "alley_play/facade_wall",
+   "x": 0,
+   "y": 542,
+   "w": 640,
+   "h": 100,
+   "orig": {
+    "x": 0,
+    "y": 40,
+    "w": 640,
+    "h": 100
+   }
+  },
+  {
+   "name": "alley_play/drainpipes",
+   "x": 641,
+   "y": 542,
+   "w": 481,
+   "h": 98,
+   "orig": {
+    "x": 0,
+    "y": 42,
+    "w": 481,
+    "h": 98
+   }
+  },
+  {
+   "name": "alley_midfar/window_lamps",
+   "x": 0,
+   "y": 643,
+   "w": 492,
+   "h": 97,
+   "orig": {
+    "x": 5,
+    "y": 23,
+    "w": 492,
+    "h": 97
+   }
+  },
+  {
+   "name": "alley_play/cast_shadow",
+   "x": 493,
+   "y": 643,
+   "w": 616,
+   "h": 97,
+   "orig": {
+    "x": 1,
+    "y": 43,
+    "w": 616,
+    "h": 97
+   }
+  },
+  {
+   "name": "alley_play/facade_shade",
+   "x": 0,
+   "y": 741,
+   "w": 508,
+   "h": 96,
+   "orig": {
+    "x": 1,
+    "y": 44,
+    "w": 508,
+    "h": 96
+   }
+  },
+  {
+   "name": "alley_play/plants",
+   "x": 509,
+   "y": 741,
+   "w": 563,
+   "h": 93,
+   "orig": {
+    "x": 3,
+    "y": 48,
+    "w": 563,
+    "h": 93
+   }
+  },
+  {
+   "name": "alley_play/doors_recess",
+   "x": 0,
+   "y": 838,
+   "w": 600,
+   "h": 92,
+   "orig": {
+    "x": 29,
+    "y": 48,
+    "w": 600,
+    "h": 92
+   }
+  },
+  {
+   "name": "alley_play/light_wall",
+   "x": 601,
+   "y": 838,
+   "w": 346,
+   "h": 90,
+   "orig": {
+    "x": 131,
+    "y": 45,
+    "w": 346,
+    "h": 90
+   }
+  },
+  {
+   "name": "alley_midfar/decals",
+   "x": 0,
+   "y": 931,
+   "w": 480,
+   "h": 87,
+   "orig": {
+    "x": 25,
+    "y": 41,
+    "w": 480,
+    "h": 87
+   }
+  },
+  {
+   "name": "alley_play/light_shafts",
+   "x": 481,
+   "y": 931,
+   "w": 37,
+   "h": 84,
+   "orig": {
+    "x": 226,
+    "y": 52,
+    "w": 37,
+    "h": 84
+   }
+  },
+  {
+   "name": "alley_far/clouds",
+   "x": 519,
+   "y": 931,
+   "w": 432,
+   "h": 80,
+   "orig": {
+    "x": 6,
+    "y": 2,
+    "w": 432,
+    "h": 80
+   }
+  },
+  {
+   "name": "alley_play/pole_wires",
+   "x": 952,
+   "y": 931,
+   "w": 251,
+   "h": 79,
+   "orig": {
+    "x": 330,
+    "y": 26,
+    "w": 251,
+    "h": 79
+   }
+  },
+  {
+   "name": "alley_play/gate_light",
+   "x": 0,
+   "y": 1019,
+   "w": 387,
+   "h": 68,
+   "orig": {
+    "x": 241,
+    "y": 72,
+    "w": 387,
+    "h": 68
+   }
+  },
+  {
+   "name": "alley_play/gate_iron",
+   "x": 388,
+   "y": 1019,
+   "w": 23,
+   "h": 66,
+   "orig": {
+    "x": 582,
+    "y": 74,
+    "w": 23,
+    "h": 66
+   }
+  },
+  {
+   "name": "alley_play/tin_awnings",
+   "x": 412,
+   "y": 1019,
+   "w": 640,
+   "h": 58,
+   "orig": {
+    "x": 0,
+    "y": 37,
+    "w": 640,
+    "h": 58
+   }
+  },
+  {
+   "name": "alley_near/flag_pole",
+   "x": 1053,
+   "y": 1019,
+   "w": 38,
+   "h": 45,
+   "orig": {
+    "x": 690,
+    "y": 8,
+    "w": 38,
+    "h": 45
+   }
+  },
+  {
+   "name": "alley_play/roll_shutters",
+   "x": 0,
+   "y": 1088,
+   "w": 334,
+   "h": 44,
+   "orig": {
+    "x": 67,
+    "y": 96,
+    "w": 334,
+    "h": 44
+   }
+  },
+  {
+   "name": "alley_play/number_plates",
+   "x": 335,
+   "y": 1088,
+   "w": 582,
+   "h": 43,
+   "orig": {
+    "x": 34,
+    "y": 58,
+    "w": 582,
+    "h": 43
+   }
+  },
+  {
+   "name": "alley_play/wall_decals",
+   "x": 0,
+   "y": 1133,
+   "w": 454,
+   "h": 43,
+   "orig": {
+    "x": 113,
+    "y": 46,
+    "w": 454,
+    "h": 43
+   }
+  },
+  {
+   "name": "alley_far/far_roofwalls",
+   "x": 455,
+   "y": 1133,
+   "w": 448,
+   "h": 42,
+   "orig": {
+    "x": 0,
+    "y": 138,
+    "w": 448,
+    "h": 42
+   }
+  },
+  {
+   "name": "alley_play/wood_doors",
+   "x": 0,
+   "y": 1177,
+   "w": 514,
+   "h": 38,
+   "orig": {
+    "x": 34,
+    "y": 102,
+    "w": 514,
+    "h": 38
+   }
+  },
+  {
+   "name": "alley_near/power_wires",
+   "x": 0,
+   "y": 1216,
+   "w": 768,
+   "h": 35,
+   "orig": {
+    "x": 0,
+    "y": 2,
+    "w": 768,
+    "h": 35
+   }
+  },
+  {
+   "name": "alley_far/sun_glow",
+   "x": 769,
+   "y": 1216,
+   "w": 33,
+   "h": 33,
+   "orig": {
+    "x": 336,
+    "y": 28,
+    "w": 33,
+    "h": 33
+   }
+  },
+  {
+   "name": "alley_play/ground_road",
+   "x": 0,
+   "y": 1252,
+   "w": 640,
+   "h": 33,
+   "orig": {
+    "x": 0,
+    "y": 147,
+    "w": 640,
+    "h": 33
+   }
+  },
+  {
+   "name": "alley_play/wall_stains",
+   "x": 641,
+   "y": 1252,
+   "w": 516,
+   "h": 32,
+   "orig": {
+    "x": 4,
+    "y": 66,
+    "w": 516,
+    "h": 32
+   }
+  },
+  {
+   "name": "alley_play/motorbikes",
+   "x": 0,
+   "y": 1286,
+   "w": 529,
+   "h": 30,
+   "orig": {
+    "x": 11,
+    "y": 120,
+    "w": 529,
+    "h": 30
+   }
+  },
+  {
+   "name": "alley_play/ac_units",
+   "x": 530,
+   "y": 1286,
+   "w": 530,
+   "h": 29,
+   "orig": {
+    "x": 24,
+    "y": 54,
+    "w": 530,
+    "h": 29
+   }
+  },
+  {
+   "name": "alley_play/rooftop_tanks",
+   "x": 0,
+   "y": 1317,
+   "w": 420,
+   "h": 29,
+   "orig": {
+    "x": 93,
+    "y": 20,
+    "w": 420,
+    "h": 29
+   }
+  },
+  {
+   "name": "alley_play/window_frames",
+   "x": 421,
+   "y": 1317,
+   "w": 490,
+   "h": 28,
+   "orig": {
+    "x": 6,
+    "y": 55,
+    "w": 490,
+    "h": 28
+   }
+  },
+  {
+   "name": "alley_far/far_tin_roofs",
+   "x": 0,
+   "y": 1347,
+   "w": 448,
+   "h": 26,
+   "orig": {
+    "x": 0,
+    "y": 128,
+    "w": 448,
+    "h": 26
+   }
+  },
+  {
+   "name": "alley_play/light_patch",
+   "x": 449,
+   "y": 1347,
+   "w": 49,
+   "h": 26,
+   "orig": {
+    "x": 183,
+    "y": 148,
+    "w": 49,
+    "h": 26
+   }
+  },
+  {
+   "name": "alley_play/balcony_cages",
+   "x": 499,
+   "y": 1347,
+   "w": 25,
+   "h": 25,
+   "orig": {
+    "x": 505,
+    "y": 66,
+    "w": 25,
+    "h": 25
+   }
+  },
+  {
+   "name": "alley_play/window_glass",
+   "x": 525,
+   "y": 1347,
+   "w": 486,
+   "h": 24,
+   "orig": {
+    "x": 8,
+    "y": 56,
+    "w": 486,
+    "h": 24
+   }
+  },
+  {
+   "name": "alley_near/vines",
+   "x": 0,
+   "y": 1374,
+   "w": 700,
+   "h": 24,
+   "orig": {
+    "x": 26,
+    "y": 13,
+    "w": 700,
+    "h": 24
+   }
+  },
+  {
+   "name": "alley_play/meter_boxes",
+   "x": 701,
+   "y": 1374,
+   "w": 192,
+   "h": 23,
+   "orig": {
+    "x": 274,
+    "y": 96,
+    "w": 192,
+    "h": 23
+   }
+  },
+  {
+   "name": "alley_midfar/roof_edges",
+   "x": 0,
+   "y": 1399,
+   "w": 512,
+   "h": 22,
+   "orig": {
+    "x": 0,
+    "y": 4,
+    "w": 512,
+    "h": 22
+   }
+  },
+  {
+   "name": "alley_play/baseboard",
+   "x": 513,
+   "y": 1399,
+   "w": 567,
+   "h": 20,
+   "orig": {
+    "x": 1,
+    "y": 120,
+    "w": 567,
+    "h": 20
+   }
+  },
+  {
+   "name": "alley_far/sun_disc",
+   "x": 1081,
+   "y": 1399,
+   "w": 19,
+   "h": 19,
+   "orig": {
+    "x": 343,
+    "y": 35,
+    "w": 19,
+    "h": 19
+   }
+  },
+  {
+   "name": "alley_near/flag_30_4",
+   "x": 1101,
+   "y": 1399,
+   "w": 22,
+   "h": 18,
+   "orig": {
+    "x": 694,
+    "y": 18,
+    "w": 22,
+    "h": 18
+   }
+  },
+  {
+   "name": "alley_play/hem_sign",
+   "x": 1124,
+   "y": 1399,
+   "w": 56,
+   "h": 17,
+   "orig": {
+    "x": 393,
+    "y": 52,
+    "w": 56,
+    "h": 17
+   }
+  },
+  {
+   "name": "alley_play/stools",
+   "x": 1181,
+   "y": 1399,
+   "w": 34,
+   "h": 15,
+   "orig": {
+    "x": 334,
+    "y": 125,
+    "w": 34,
+    "h": 15
+   }
+  },
+  {
+   "name": "alley_near/tin_eave",
+   "x": 0,
+   "y": 1422,
+   "w": 768,
+   "h": 14,
+   "orig": {
+    "x": 0,
+    "y": 0,
+    "w": 768,
+    "h": 14
+   }
+  },
+  {
+   "name": "alley_play/roof_ext",
+   "x": 769,
+   "y": 1422,
+   "w": 53,
+   "h": 12,
+   "orig": {
+    "x": 168,
+    "y": 25,
+    "w": 53,
+    "h": 12
+   }
+  },
+  {
+   "name": "alley_play/laundry_clothes",
+   "x": 823,
+   "y": 1422,
+   "w": 260,
+   "h": 11,
+   "orig": {
+    "x": 295,
+    "y": 71,
+    "w": 260,
+    "h": 11
+   }
+  },
+  {
+   "name": "alley_far/far_tanks",
+   "x": 1084,
+   "y": 1422,
+   "w": 9,
+   "h": 10,
+   "orig": {
+    "x": 71,
+    "y": 135,
+    "w": 9,
+    "h": 10
+   }
+  },
+  {
+   "name": "alley_near/eave_shadow",
+   "x": 0,
+   "y": 1437,
+   "w": 768,
+   "h": 8,
+   "orig": {
+    "x": 0,
+    "y": 14,
+    "w": 768,
+    "h": 8
+   }
+  },
+  {
+   "name": "alley_play/street_light",
+   "x": 769,
+   "y": 1437,
+   "w": 21,
+   "h": 7,
+   "orig": {
+    "x": 450,
+    "y": 30,
+    "w": 21,
+    "h": 7
+   }
+  },
+  {
+   "name": "alley_play/drying_rods",
+   "x": 791,
+   "y": 1437,
+   "w": 271,
+   "h": 6,
+   "orig": {
+    "x": 292,
+    "y": 70,
+    "w": 271,
+    "h": 6
+   }
+  },
+  {
+   "name": "alley_far/haze_horizon",
+   "x": 0,
+   "y": 1446,
+   "w": 448,
+   "h": 5,
+   "orig": {
+    "x": 0,
+    "y": 128,
+    "w": 448,
+    "h": 5
+   }
+  },
+  {
+   "name": "alley_play/ground_curb",
+   "x": 449,
+   "y": 1446,
+   "w": 640,
+   "h": 4,
+   "orig": {
+    "x": 0,
+    "y": 143,
+    "w": 640,
+    "h": 4
+   }
+  },
+  {
+   "name": "alley_near/insulators",
+   "x": 0,
+   "y": 1452,
+   "w": 552,
+   "h": 4,
+   "orig": {
+    "x": 22,
+    "y": 2,
+    "w": 552,
+    "h": 4
+   }
+  },
+  {
+   "name": "alley_play/contact_shadows",
+   "x": 553,
+   "y": 1452,
+   "w": 537,
+   "h": 3,
+   "orig": {
+    "x": 8,
+    "y": 150,
+    "w": 537,
+    "h": 3
+   }
+  },
+  {
+   "name": "alley_play/ground_gutter",
+   "x": 0,
+   "y": 1457,
+   "w": 640,
+   "h": 3,
+   "orig": {
+    "x": 0,
+    "y": 140,
+    "w": 640,
+    "h": 3
+   }
+  }
+ ]
+}

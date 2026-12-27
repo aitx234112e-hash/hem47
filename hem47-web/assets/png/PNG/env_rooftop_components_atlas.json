@@ -1,0 +1,747 @@
+{
+ "asset": "env_rooftop_components_atlas",
+ "note": "slice name = sprite/layer; offsets give each layer's position inside its original canvas",
+ "slices": [
+  {
+   "name": "rooftop_far/sky",
+   "x": 0,
+   "y": 1,
+   "w": 1280,
+   "h": 180,
+   "orig": {
+    "x": 0,
+    "y": 0,
+    "w": 1280,
+    "h": 180
+   }
+  },
+  {
+   "name": "rooftop_mid/crane",
+   "x": 0,
+   "y": 182,
+   "w": 157,
+   "h": 124,
+   "orig": {
+    "x": 861,
+    "y": 2,
+    "w": 157,
+    "h": 124
+   }
+  },
+  {
+   "name": "rooftop_near/trellis_pole",
+   "x": 158,
+   "y": 182,
+   "w": 5,
+   "h": 105,
+   "orig": {
+    "x": 334,
+    "y": 40,
+    "w": 5,
+    "h": 105
+   }
+  },
+  {
+   "name": "rooftop_far/far_landmark",
+   "x": 164,
+   "y": 182,
+   "w": 35,
+   "h": 100,
+   "orig": {
+    "x": 538,
+    "y": 26,
+    "w": 35,
+    "h": 100
+   }
+  },
+  {
+   "name": "rooftop_far/clouds",
+   "x": 0,
+   "y": 307,
+   "w": 1224,
+   "h": 88,
+   "orig": {
+    "x": 40,
+    "y": 4,
+    "w": 1224,
+    "h": 88
+   }
+  },
+  {
+   "name": "rooftop_near/house_wall",
+   "x": 0,
+   "y": 396,
+   "w": 189,
+   "h": 86,
+   "orig": {
+    "x": 0,
+    "y": 58,
+    "w": 189,
+    "h": 86
+   }
+  },
+  {
+   "name": "rooftop_near/laundry_poles",
+   "x": 190,
+   "y": 396,
+   "w": 194,
+   "h": 84,
+   "orig": {
+    "x": 1060,
+    "y": 60,
+    "w": 194,
+    "h": 84
+   }
+  },
+  {
+   "name": "rooftop_far/far_buildings",
+   "x": 0,
+   "y": 483,
+   "w": 1280,
+   "h": 80,
+   "orig": {
+    "x": 0,
+    "y": 47,
+    "w": 1280,
+    "h": 80
+   }
+  },
+  {
+   "name": "rooftop_mid/mid_buildings",
+   "x": 0,
+   "y": 564,
+   "w": 1241,
+   "h": 77,
+   "orig": {
+    "x": 10,
+    "y": 52,
+    "w": 1241,
+    "h": 77
+   }
+  },
+  {
+   "name": "rooftop_near/house_stains",
+   "x": 0,
+   "y": 642,
+   "w": 164,
+   "h": 69,
+   "orig": {
+    "x": 6,
+    "y": 66,
+    "w": 164,
+    "h": 69
+   }
+  },
+  {
+   "name": "rooftop_mid/construction_frame",
+   "x": 165,
+   "y": 642,
+   "w": 191,
+   "h": 64,
+   "orig": {
+    "x": 770,
+    "y": 62,
+    "w": 191,
+    "h": 64
+   }
+  },
+  {
+   "name": "rooftop_far/far_ground",
+   "x": 0,
+   "y": 712,
+   "w": 1280,
+   "h": 58,
+   "orig": {
+    "x": 0,
+    "y": 122,
+    "w": 1280,
+    "h": 58
+   }
+  },
+  {
+   "name": "rooftop_near/bougainvillea",
+   "x": 0,
+   "y": 771,
+   "w": 333,
+   "h": 58,
+   "orig": {
+    "x": 2,
+    "y": 30,
+    "w": 333,
+    "h": 58
+   }
+  },
+  {
+   "name": "rooftop_near/tank_body",
+   "x": 334,
+   "y": 771,
+   "w": 55,
+   "h": 57,
+   "orig": {
+    "x": 250,
+    "y": 56,
+    "w": 55,
+    "h": 57
+   }
+  },
+  {
+   "name": "rooftop_near/bougainvillea_hi",
+   "x": 390,
+   "y": 771,
+   "w": 327,
+   "h": 54,
+   "orig": {
+    "x": 4,
+    "y": 31,
+    "w": 327,
+    "h": 54
+   }
+  },
+  {
+   "name": "rooftop_near/bougainvillea_shade",
+   "x": 718,
+   "y": 771,
+   "w": 325,
+   "h": 54,
+   "orig": {
+    "x": 5,
+    "y": 31,
+    "w": 325,
+    "h": 54
+   }
+  },
+  {
+   "name": "rooftop_mid/mid_windows",
+   "x": 0,
+   "y": 830,
+   "w": 1229,
+   "h": 46,
+   "orig": {
+    "x": 16,
+    "y": 62,
+    "w": 1229,
+    "h": 46
+   }
+  },
+  {
+   "name": "rooftop_mid/billboard_board",
+   "x": 0,
+   "y": 877,
+   "w": 125,
+   "h": 45,
+   "orig": {
+    "x": 640,
+    "y": 54,
+    "w": 125,
+    "h": 45
+   }
+  },
+  {
+   "name": "rooftop_near/leaves",
+   "x": 126,
+   "y": 877,
+   "w": 313,
+   "h": 45,
+   "orig": {
+    "x": 12,
+    "y": 35,
+    "w": 313,
+    "h": 45
+   }
+  },
+  {
+   "name": "rooftop_near/door_recess",
+   "x": 440,
+   "y": 877,
+   "w": 26,
+   "h": 39,
+   "orig": {
+    "x": 62,
+    "y": 105,
+    "w": 26,
+    "h": 39
+   }
+  },
+  {
+   "name": "rooftop_mid/parapet_pillars",
+   "x": 0,
+   "y": 923,
+   "w": 1177,
+   "h": 37,
+   "orig": {
+    "x": 58,
+    "y": 108,
+    "w": 1177,
+    "h": 37
+   }
+  },
+  {
+   "name": "rooftop_near/broom",
+   "x": 1178,
+   "y": 923,
+   "w": 8,
+   "h": 36,
+   "orig": {
+    "x": 190,
+    "y": 108,
+    "w": 8,
+    "h": 36
+   }
+  },
+  {
+   "name": "rooftop_near/door_frame",
+   "x": 1187,
+   "y": 923,
+   "w": 20,
+   "h": 36,
+   "orig": {
+    "x": 65,
+    "y": 108,
+    "w": 20,
+    "h": 36
+   }
+  },
+  {
+   "name": "rooftop_near/floor_joints",
+   "x": 0,
+   "y": 961,
+   "w": 1280,
+   "h": 36,
+   "orig": {
+    "x": 0,
+    "y": 144,
+    "w": 1280,
+    "h": 36
+   }
+  },
+  {
+   "name": "rooftop_near/floor_tiles",
+   "x": 0,
+   "y": 998,
+   "w": 1280,
+   "h": 36,
+   "orig": {
+    "x": 0,
+    "y": 144,
+    "w": 1280,
+    "h": 36
+   }
+  },
+  {
+   "name": "rooftop_near/laundry_clothes",
+   "x": 0,
+   "y": 1035,
+   "w": 121,
+   "h": 36,
+   "orig": {
+    "x": 1090,
+    "y": 63,
+    "w": 121,
+    "h": 36
+   }
+  },
+  {
+   "name": "rooftop_mid/billboard_art",
+   "x": 122,
+   "y": 1035,
+   "w": 58,
+   "h": 34,
+   "orig": {
+    "x": 702,
+    "y": 59,
+    "w": 58,
+    "h": 34
+   }
+  },
+  {
+   "name": "rooftop_mid/billboard_text",
+   "x": 181,
+   "y": 1035,
+   "w": 53,
+   "h": 34,
+   "orig": {
+    "x": 645,
+    "y": 59,
+    "w": 53,
+    "h": 34
+   }
+  },
+  {
+   "name": "rooftop_near/door_leaf",
+   "x": 235,
+   "y": 1035,
+   "w": 16,
+   "h": 34,
+   "orig": {
+    "x": 67,
+    "y": 110,
+    "w": 16,
+    "h": 34
+   }
+  },
+  {
+   "name": "rooftop_near/tin_roof_right",
+   "x": 252,
+   "y": 1035,
+   "w": 16,
+   "h": 33,
+   "orig": {
+    "x": 1264,
+    "y": 56,
+    "w": 16,
+    "h": 33
+   }
+  },
+  {
+   "name": "rooftop_near/tank_legs",
+   "x": 269,
+   "y": 1035,
+   "w": 59,
+   "h": 32,
+   "orig": {
+    "x": 242,
+    "y": 112,
+    "w": 59,
+    "h": 32
+   }
+  },
+  {
+   "name": "rooftop_mid/rust_streaks",
+   "x": 0,
+   "y": 1072,
+   "w": 1209,
+   "h": 31,
+   "orig": {
+    "x": 37,
+    "y": 106,
+    "w": 1209,
+    "h": 31
+   }
+  },
+  {
+   "name": "rooftop_near/vines",
+   "x": 0,
+   "y": 1104,
+   "w": 255,
+   "h": 30,
+   "orig": {
+    "x": 69,
+    "y": 44,
+    "w": 255,
+    "h": 30
+   }
+  },
+  {
+   "name": "rooftop_mid/fence_rails",
+   "x": 0,
+   "y": 1135,
+   "w": 1280,
+   "h": 29,
+   "orig": {
+    "x": 0,
+    "y": 100,
+    "w": 1280,
+    "h": 29
+   }
+  },
+  {
+   "name": "rooftop_far/far_trees",
+   "x": 0,
+   "y": 1165,
+   "w": 1280,
+   "h": 28,
+   "orig": {
+    "x": 0,
+    "y": 103,
+    "w": 1280,
+    "h": 28
+   }
+  },
+  {
+   "name": "rooftop_mid/billboard_post",
+   "x": 0,
+   "y": 1194,
+   "w": 96,
+   "h": 25,
+   "orig": {
+    "x": 654,
+    "y": 98,
+    "w": 96,
+    "h": 25
+   }
+  },
+  {
+   "name": "rooftop_near/door_glass",
+   "x": 97,
+   "y": 1194,
+   "w": 11,
+   "h": 22,
+   "orig": {
+    "x": 69,
+    "y": 112,
+    "w": 11,
+    "h": 22
+   }
+  },
+  {
+   "name": "rooftop_near/tank_bands",
+   "x": 109,
+   "y": 1194,
+   "w": 55,
+   "h": 22,
+   "orig": {
+    "x": 250,
+    "y": 76,
+    "w": 55,
+    "h": 22
+   }
+  },
+  {
+   "name": "rooftop_near/stool",
+   "x": 165,
+   "y": 1194,
+   "w": 23,
+   "h": 20,
+   "orig": {
+    "x": 28,
+    "y": 124,
+    "w": 23,
+    "h": 20
+   }
+  },
+  {
+   "name": "rooftop_mid/fence_bars",
+   "x": 0,
+   "y": 1220,
+   "w": 1278,
+   "h": 19,
+   "orig": {
+    "x": 0,
+    "y": 107,
+    "w": 1278,
+    "h": 19
+   }
+  },
+  {
+   "name": "rooftop_near/plants",
+   "x": 0,
+   "y": 1240,
+   "w": 681,
+   "h": 19,
+   "orig": {
+    "x": 355,
+    "y": 108,
+    "w": 681,
+    "h": 19
+   }
+  },
+  {
+   "name": "rooftop_near/bucket",
+   "x": 682,
+   "y": 1240,
+   "w": 21,
+   "h": 18,
+   "orig": {
+    "x": 132,
+    "y": 126,
+    "w": 21,
+    "h": 18
+   }
+  },
+  {
+   "name": "rooftop_near/pots",
+   "x": 0,
+   "y": 1260,
+   "w": 683,
+   "h": 18,
+   "orig": {
+    "x": 348,
+    "y": 126,
+    "w": 683,
+    "h": 18
+   }
+  },
+  {
+   "name": "rooftop_mid/parapet_wall",
+   "x": 0,
+   "y": 1279,
+   "w": 1280,
+   "h": 17,
+   "orig": {
+    "x": 0,
+    "y": 128,
+    "w": 1280,
+    "h": 17
+   }
+  },
+  {
+   "name": "rooftop_near/vent_lattice",
+   "x": 0,
+   "y": 1297,
+   "w": 19,
+   "h": 17,
+   "orig": {
+    "x": 106,
+    "y": 84,
+    "w": 19,
+    "h": 17
+   }
+  },
+  {
+   "name": "rooftop_mid/parapet_stains",
+   "x": 20,
+   "y": 1297,
+   "w": 1158,
+   "h": 14,
+   "orig": {
+    "x": 94,
+    "y": 130,
+    "w": 1158,
+    "h": 14
+   }
+  },
+  {
+   "name": "rooftop_near/brick_patch",
+   "x": 1179,
+   "y": 1297,
+   "w": 14,
+   "h": 13,
+   "orig": {
+    "x": 18,
+    "y": 98,
+    "w": 14,
+    "h": 13
+   }
+  },
+  {
+   "name": "rooftop_near/flowers",
+   "x": 1194,
+   "y": 1297,
+   "w": 23,
+   "h": 13,
+   "orig": {
+    "x": 1006,
+    "y": 108,
+    "w": 23,
+    "h": 13
+   }
+  },
+  {
+   "name": "rooftop_near/tank_base",
+   "x": 1218,
+   "y": 1297,
+   "w": 61,
+   "h": 12,
+   "orig": {
+    "x": 246,
+    "y": 132,
+    "w": 61,
+    "h": 12
+   }
+  },
+  {
+   "name": "rooftop_near/tin_roof_low",
+   "x": 0,
+   "y": 1315,
+   "w": 84,
+   "h": 12,
+   "orig": {
+    "x": 1196,
+    "y": 124,
+    "w": 84,
+    "h": 12
+   }
+  },
+  {
+   "name": "rooftop_mid/construction_rebar",
+   "x": 85,
+   "y": 1315,
+   "w": 184,
+   "h": 10,
+   "orig": {
+    "x": 775,
+    "y": 52,
+    "w": 184,
+    "h": 10
+   }
+  },
+  {
+   "name": "rooftop_near/awning_bracket",
+   "x": 270,
+   "y": 1315,
+   "w": 41,
+   "h": 9,
+   "orig": {
+    "x": 54,
+    "y": 98,
+    "w": 41,
+    "h": 9
+   }
+  },
+  {
+   "name": "rooftop_near/awning_tin",
+   "x": 312,
+   "y": 1315,
+   "w": 51,
+   "h": 9,
+   "orig": {
+    "x": 50,
+    "y": 90,
+    "w": 51,
+    "h": 9
+   }
+  },
+  {
+   "name": "rooftop_near/basin",
+   "x": 364,
+   "y": 1315,
+   "w": 31,
+   "h": 8,
+   "orig": {
+    "x": 158,
+    "y": 136,
+    "w": 31,
+    "h": 8
+   }
+  },
+  {
+   "name": "rooftop_near/house_cap",
+   "x": 396,
+   "y": 1315,
+   "w": 192,
+   "h": 7,
+   "orig": {
+    "x": 0,
+    "y": 54,
+    "w": 192,
+    "h": 7
+   }
+  },
+  {
+   "name": "rooftop_near/trellis_beam",
+   "x": 589,
+   "y": 1315,
+   "w": 341,
+   "h": 4,
+   "orig": {
+    "x": 0,
+    "y": 40,
+    "w": 341,
+    "h": 4
+   }
+  },
+  {
+   "name": "rooftop_near/laundry_rod",
+   "x": 931,
+   "y": 1315,
+   "w": 194,
+   "h": 3,
+   "orig": {
+    "x": 1060,
+    "y": 62,
+    "w": 194,
+    "h": 3
+   }
+  }
+ ]
+}

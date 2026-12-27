@@ -1,0 +1,13 @@
+
+#Ignore vscode AI rules
+.github/instructions/codacy.instructions.md
+
+# build output: regenerate with  python hem47-web/build_deploy.py
+hem47-deploy/
+
+# local tooling, kept on this machine only
+.claude/
+.netlify/
+
+# personal document, not part of the game
+*Potential Graduand Correspondence*.pdf

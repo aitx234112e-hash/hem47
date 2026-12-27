@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hẻm 47</title>
+<link rel="icon" href="img/icon/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icon/favicon-32.png">
+<link rel="apple-touch-icon" href="img/icon/apple-touch-icon.png">
+<meta name="theme-color" content="#231B18">
+<meta name="claude:search" content="Trang giới thiệu game phiêu lưu 2D pixel art Hẻm 47 và dự án nghiên cứu học thuật đi kèm. Đầu trang là cảnh hẻm full màn hình với nhân vật chibi kéo vali đi qua hàng xóm đứng dọc hẻm và biển tên treo; bên dưới là phần giới thiệu dự án (đề tài được giữ bí mật), dãy nhà hàng xóm có bong bóng thoại, bốn chặng bối cảnh và tờ thông báo sắp mở đăng ký tham gia nghiên cứu; phần giới thiệu kèm tên nhóm thực hiện. Kiểu landing page tông tối cho game indie.">
+<link rel="preload" href="fonts/minecraft-supported-vietnamese.otf" as="font" type="font/otf" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Handjet:wght@400..800&display=block" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>/* loading screen on every visit, never with reduced motion; decided before first paint */
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('loading')</script>
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true">
+<div class="ld-box">
+<p class="ld-t"><span class="ld-msg">Chờ xíu nha</span><span class="ld-dots"><i>.</i><i>.</i><i>.</i></span></p>
+<div class="ld-track"><div class="ld-walker"><img class="ld-bag" src="img/prop_vali_hong.png" alt=""><img class="ld-me on" src="img/char_player_f_walk_01.png" alt=""><img class="ld-me" src="img/char_player_f_walk_02.png" alt=""><img class="ld-me" src="img/char_player_f_walk_03.png" alt=""><img class="ld-me" src="img/char_player_f_walk_04.png" alt=""><img class="ld-me" src="img/char_player_f_walk_05.png" alt=""><img class="ld-me" src="img/char_player_f_walk_06.png" alt=""><img class="ld-me" src="img/char_player_f_walk_07.png" alt=""><img class="ld-me" src="img/char_player_f_walk_08.png" alt=""></div></div>
+<div class="ld-bar"><div class="ld-fill"></div></div>
+<p class="ld-foot"><span class="ld-skip">Bấm để bỏ qua</span><span class="ld-pct">0%</span></p>
+</div>
+</div>
+<script src="js/loader.js"></script>
+
+<nav class="site-nav" aria-label="Điều hướng chính">
+<a class="nav-brand" href="#top" aria-label="Hẻm 47, về đầu trang"><img class="nav-logo" src="img/logo-hem47-px.svg" width="128" height="36" alt=""></a>
+<div class="nav-links">
+<a class="nav-link" href="#gioi-thieu">Giới thiệu</a>
+<a class="nav-link" href="#nhan-vat">Nhân vật</a>
+<a class="nav-link" href="#boi-canh">Bối cảnh</a>
+<a class="nav-cta" href="#tham-gia" data-reg-link data-reg-open="Đăng ký tham gia">Sắp mở đăng ký</a>
+</div>
+</nav>
+
+<header class="hero" id="top">
+<div class="scene px" id="scene" aria-label="Cảnh hẻm pixel cuộn ngang, nhân vật chính kéo vali hồng đi bộ">
+<div class="layer" data-s=".08" data-w="448" style="background-image:url(img/env_alley_far_448x180.png)"></div>
+<div class="layer" data-s=".22" data-w="512" style="background-image:url(img/env_alley_midfar_512x180.png)"></div>
+<div class="layer" data-s=".55" data-w="640" style="background-image:url(img/env_alley_play_640x180.png)"></div>
+<div class="cat" id="cat"><img class="tim" src="img/fx_cat_tim.png" alt=""></div>
+<div class="walker"><img class="bag" src="img/prop_vali_hong.png" alt=""></div>
+<div class="layer" data-s=".8" data-w="768" style="background-image:url(img/env_alley_near_768x180.png)"></div>
+</div>
+<div class="title">
+<div class="hang"><div class="sign"><img class="sign-board-art px" src="img/hem47-sign-board-px.png" width="96" height="48" alt="" fetchpriority="high"><div class="sign-copy"><h1><span class="vh">Hẻm 47</span><svg class="logo-px" viewBox="0 0 64 18" shape-rendering="crispEdges" aria-hidden="true"><rect x="14" y="0" width="6" height="1" fill="#0D1B36"/><rect x="0" y="1" width="5" height="1" fill="#0D1B36"/><rect x="7" y="1" width="5" height="1" fill="#0D1B36"/><rect x="14" y="1" width="1" height="1" fill="#0D1B36"/><rect x="15" y="1" width="4" height="1" fill="#FFFDF6"/><rect x="19" y="1" width="1" height="1" fill="#0D1B36"/><rect x="45" y="1" width="18" height="1" fill="#0D1B36"/><rect x="0" y="2" width="1" height="1" fill="#0D1B36"/><rect x="1" y="2" width="2" height="1" fill="#FFFFFF"/><rect x="3" y="2" width="1" height="1" fill="#FFFDF6"/><rect x="4" y="2" width="1" height="1" fill="#0D1B36"/><rect x="7" y="2" width="1" height="1" fill="#0D1B36"/><rect x="8" y="2" width="3" height="1" fill="#FFFDF6"/><rect x="11" y="2" width="1" height="1" fill="#0D1B36"/><rect x="14" y="2" width="4" height="1" fill="#0D1B36"/><rect x="18" y="2" width="1" height="1" fill="#F4EAD5"/><rect x="19" y="2" width="1" height="1" fill="#0D1B36"/><rect x="20" y="2" width="1" height="1" fill="#0A1326"/><rect x="44" y="2" width="2" height="1" fill="#0D1B36"/><rect x="46" y="2" width="4" height="1" fill="#FFE3A0"/><rect x="50" y="2" width="2" height="1" fill="#0D1B36"/><rect x="52" y="2" width="10" height="1" fill="#FFE3A0"/><rect x="62" y="2" width="1" height="1" fill="#0D1B36"/><rect x="0" y="3" width="1" height="1" fill="#0D1B36"/><rect x="1" y="3" width="3" height="1" fill="#F4EAD5"/><rect x="4" y="3" width="1" height="1" fill="#0D1B36"/><rect x="5" y="3" width="1" height="1" fill="#0A1326"/><rect x="7" y="3" width="1" height="1" fill="#0D1B36"/><rect x="8" y="3" width="3" height="1" fill="#F4EAD5"/><rect x="11" y="3" width="1" height="1" fill="#0D1B36"/><rect x="12" y="3" width="1" height="1" fill="#0A1326"/><rect x="14" y="3" width="1" height="1" fill="#132a52"/><rect x="15" y="3" width="1" height="1" fill="#0A1326"/><rect x="16" y="3" width="1" height="1" fill="#0D1B36"/><rect x="17" y="3" width="1" height="1" fill="#F4EAD5"/><rect x="18" y="3" width="2" height="1" fill="#0D1B36"/><rect x="20" y="3" width="1" height="1" fill="#0A1326"/><rect x="43" y="3" width="2" height="1" fill="#0D1B36"/><rect x="45" y="3" width="5" height="1" fill="#F7B544"/><rect x="50" y="3" width="2" height="1" fill="#0D1B36"/><rect x="52" y="3" width="10" height="1" fill="#F7B544"/><rect x="62" y="3" width="1" height="1" fill="#0D1B36"/><rect x="63" y="3" width="1" height="1" fill="#0A1326"/><rect x="0" y="4" width="1" height="1" fill="#0D1B36"/><rect x="1" y="4" width="3" height="1" fill="#F4EAD5"/><rect x="4" y="4" width="1" height="1" fill="#0D1B36"/><rect x="5" y="4" width="1" height="1" fill="#0A1326"/><rect x="7" y="4" width="1" height="1" fill="#0D1B36"/><rect x="8" y="4" width="3" height="1" fill="#F4EAD5"/><rect x="11" y="4" width="1" height="1" fill="#0D1B36"/><rect x="12" y="4" width="1" height="1" fill="#0A1326"/><rect x="15" y="4" width="1" height="1" fill="#0A1326"/><rect x="16" y="4" width="1" height="1" fill="#0D1B36"/><rect x="17" y="4" width="1" height="1" fill="#F4EAD5"/><rect x="18" y="4" width="1" height="1" fill="#0D1B36"/><rect x="19" y="4" width="2" height="1" fill="#0A1326"/><rect x="42" y="4" width="2" height="1" fill="#0D1B36"/><rect x="44" y="4" width="6" height="1" fill="#F7B544"/><rect x="50" y="4" width="9" height="1" fill="#0D1B36"/><rect x="59" y="4" width="3" height="1" fill="#F7B544"/><rect x="62" y="4" width="1" height="1" fill="#0D1B36"/><rect x="63" y="4" width="1" height="1" fill="#0A1326"/><rect x="0" y="5" width="1" height="1" fill="#0D1B36"/><rect x="1" y="5" width="3" height="1" fill="#F4EAD5"/><rect x="4" y="5" width="1" height="1" fill="#0D1B36"/><rect x="5" y="5" width="1" height="1" fill="#0A1326"/><rect x="7" y="5" width="1" height="1" fill="#0D1B36"/><rect x="8" y="5" width="3" height="1" fill="#F4EAD5"/><rect x="11" y="5" width="1" height="1" fill="#0D1B36"/><rect x="12" y="5" width="1" height="1" fill="#0A1326"/><rect x="13" y="5" width="7" height="1" fill="#0D1B36"/><rect x="20" y="5" width="1" height="1" fill="#0A1326"/><rect x="21" y="5" width="15" height="1" fill="#0D1B36"/><rect x="41" y="5" width="2" height="1" fill="#0D1B36"/><rect x="43" y="5" width="3" height="1" fill="#F7B544"/><rect x="46" y="5" width="1" height="1" fill="#0D1B36"/><rect x="47" y="5" width="3" height="1" fill="#F7B544"/><rect x="50" y="5" width="1" height="1" fill="#0D1B36"/><rect x="51" y="5" width="5" height="1" fill="#0A1326"/><rect x="56" y="5" width="2" height="1" fill="#0D1B36"/><rect x="58" y="5" width="3" height="1" fill="#F7B544"/><rect x="61" y="5" width="2" height="1" fill="#0D1B36"/><rect x="63" y="5" width="1" height="1" fill="#0A1326"/><rect x="0" y="6" width="1" height="1" fill="#0D1B36"/><rect x="1" y="6" width="3" height="1" fill="#F4EAD5"/><rect x="4" y="6" width="4" height="1" fill="#0D1B36"/><rect x="8" y="6" width="3" height="1" fill="#F4EAD5"/><rect x="11" y="6" width="3" height="1" fill="#0D1B36"/><rect x="14" y="6" width="5" height="1" fill="#FFFDF6"/><rect x="19" y="6" width="3" height="1" fill="#0D1B36"/><rect x="22" y="6" width="13" height="1" fill="#FFFDF6"/><rect x="35" y="6" width="2" height="1" fill="#0D1B36"/><rect x="40" y="6" width="2" height="1" fill="#0D1B36"/><rect x="42" y="6" width="3" height="1" fill="#F7B544"/><rect x="45" y="6" width="2" height="1" fill="#0D1B36"/><rect x="47" y="6" width="3" height="1" fill="#F7B544"/><rect x="50" y="6" width="1" height="1" fill="#0D1B36"/><rect x="51" y="6" width="5" height="1" fill="#0A1326"/><rect x="56" y="6" width="1" height="1" fill="#0D1B36"/><rect x="57" y="6" width="3" height="1" fill="#F7B544"/><rect x="60" y="6" width="2" height="1" fill="#0D1B36"/><rect x="62" y="6" width="2" height="1" fill="#0A1326"/><rect x="0" y="7" width="1" height="1" fill="#0D1B36"/><rect x="1" y="7" width="10" height="1" fill="#F4EAD5"/><rect x="11" y="7" width="2" height="1" fill="#0D1B36"/><rect x="13" y="7" width="7" height="1" fill="#F4EAD5"/><rect x="20" y="7" width="2" height="1" fill="#0D1B36"/><rect x="22" y="7" width="14" height="1" fill="#F4EAD5"/><rect x="36" y="7" width="2" height="1" fill="#0D1B36"/><rect x="40" y="7" width="1" height="1" fill="#0D1B36"/><rect x="41" y="7" width="3" height="1" fill="#F7B544"/><rect x="44" y="7" width="3" height="1" fill="#0D1B36"/><rect x="47" y="7" width="3" height="1" fill="#F7B544"/><rect x="50" y="7" width="2" height="1" fill="#0D1B36"/><rect x="55" y="7" width="2" height="1" fill="#0D1B36"/><rect x="57" y="7" width="3" height="1" fill="#F7B544"/><rect x="60" y="7" width="1" height="1" fill="#0D1B36"/><rect x="61" y="7" width="3" height="1" fill="#0A1326"/><rect x="0" y="8" width="1" height="1" fill="#0D1B36"/><rect x="1" y="8" width="10" height="1" fill="#F4EAD5"/><rect x="11" y="8" width="1" height="1" fill="#0D1B36"/><rect x="12" y="8" width="3" height="1" fill="#F4EAD5"/><rect x="15" y="8" width="3" height="1" fill="#0D1B36"/><rect x="18" y="8" width="3" height="1" fill="#F4EAD5"/><rect x="21" y="8" width="1" height="1" fill="#0D1B36"/><rect x="22" y="8" width="15" height="1" fill="#F4EAD5"/><rect x="37" y="8" width="1" height="1" fill="#0D1B36"/><rect x="40" y="8" width="1" height="1" fill="#0D1B36"/><rect x="41" y="8" width="10" height="1" fill="#F7B544"/><rect x="51" y="8" width="1" height="1" fill="#0D1B36"/><rect x="55" y="8" width="1" height="1" fill="#0D1B36"/><rect x="56" y="8" width="3" height="1" fill="#F7B544"/><rect x="59" y="8" width="2" height="1" fill="#0D1B36"/><rect x="61" y="8" width="2" height="1" fill="#0A1326"/><rect x="0" y="9" width="1" height="1" fill="#0D1B36"/><rect x="1" y="9" width="10" height="1" fill="#F4EAD5"/><rect x="11" y="9" width="1" height="1" fill="#0D1B36"/><rect x="12" y="9" width="9" height="1" fill="#F4EAD5"/><rect x="21" y="9" width="1" height="1" fill="#0D1B36"/><rect x="22" y="9" width="3" height="1" fill="#F4EAD5"/><rect x="25" y="9" width="3" height="1" fill="#0D1B36"/><rect x="28" y="9" width="3" height="1" fill="#F4EAD5"/><rect x="31" y="9" width="3" height="1" fill="#0D1B36"/><rect x="34" y="9" width="3" height="1" fill="#F4EAD5"/><rect x="37" y="9" width="1" height="1" fill="#0D1B36"/><rect x="38" y="9" width="1" height="1" fill="#0A1326"/><rect x="40" y="9" width="1" height="1" fill="#0D1B36"/><rect x="41" y="9" width="10" height="1" fill="#F7B544"/><rect x="51" y="9" width="1" height="1" fill="#0D1B36"/><rect x="52" y="9" width="1" height="1" fill="#0A1326"/><rect x="54" y="9" width="2" height="1" fill="#0D1B36"/><rect x="56" y="9" width="3" height="1" fill="#F7B544"/><rect x="59" y="9" width="1" height="1" fill="#0D1B36"/><rect x="60" y="9" width="2" height="1" fill="#0A1326"/><rect x="0" y="10" width="1" height="1" fill="#0D1B36"/><rect x="1" y="10" width="3" height="1" fill="#F4EAD5"/><rect x="4" y="10" width="4" height="1" fill="#0D1B36"/><rect x="8" y="10" width="3" height="1" fill="#F4EAD5"/><rect x="11" y="10" width="1" height="1" fill="#0D1B36"/><rect x="12" y="10" width="9" height="1" fill="#F4EAD5"/><rect x="21" y="10" width="1" height="1" fill="#0D1B36"/><rect x="22" y="10" width="3" height="1" fill="#F4EAD5"/><rect x="25" y="10" width="1" height="1" fill="#0D1B36"/><rect x="26" y="10" width="1" height="1" fill="#0A1326"/><rect x="27" y="10" width="1" height="1" fill="#0D1B36"/><rect x="28" y="10" width="3" height="1" fill="#F4EAD5"/><rect x="31" y="10" width="1" height="1" fill="#0D1B36"/><rect x="32" y="10" width="1" height="1" fill="#0A1326"/><rect x="33" y="10" width="1" height="1" fill="#0D1B36"/><rect x="34" y="10" width="3" height="1" fill="#F4EAD5"/><rect x="37" y="10" width="1" height="1" fill="#0D1B36"/><rect x="38" y="10" width="1" height="1" fill="#0A1326"/><rect x="40" y="10" width="7" height="1" fill="#0D1B36"/><rect x="47" y="10" width="3" height="1" fill="#F7B544"/><rect x="50" y="10" width="2" height="1" fill="#0D1B36"/><rect x="52" y="10" width="1" height="1" fill="#0A1326"/><rect x="54" y="10" width="1" height="1" fill="#0D1B36"/><rect x="55" y="10" width="3" height="1" fill="#F7B544"/><rect x="58" y="10" width="2" height="1" fill="#0D1B36"/><rect x="60" y="10" width="2" height="1" fill="#0A1326"/><rect x="0" y="11" width="1" height="1" fill="#0D1B36"/><rect x="1" y="11" width="3" height="1" fill="#F4EAD5"/><rect x="4" y="11" width="1" height="1" fill="#0D1B36"/><rect x="5" y="11" width="2" height="1" fill="#0A1326"/><rect x="7" y="11" width="1" height="1" fill="#0D1B36"/><rect x="8" y="11" width="3" height="1" fill="#F4EAD5"/><rect x="11" y="11" width="1" height="1" fill="#0D1B36"/><rect x="12" y="11" width="3" height="1" fill="#F4EAD5"/><rect x="15" y="11" width="7" height="1" fill="#0D1B36"/><rect x="22" y="11" width="3" height="1" fill="#F4EAD5"/><rect x="25" y="11" width="1" height="1" fill="#0D1B36"/><rect x="26" y="11" width="1" height="1" fill="#0A1326"/><rect x="27" y="11" width="1" height="1" fill="#0D1B36"/><rect x="28" y="11" width="3" height="1" fill="#F4EAD5"/><rect x="31" y="11" width="1" height="1" fill="#0D1B36"/><rect x="32" y="11" width="1" height="1" fill="#0A1326"/><rect x="33" y="11" width="1" height="1" fill="#0D1B36"/><rect x="34" y="11" width="3" height="1" fill="#F4EAD5"/><rect x="37" y="11" width="1" height="1" fill="#0D1B36"/><rect x="38" y="11" width="1" height="1" fill="#0A1326"/><rect x="40" y="11" width="1" height="1" fill="#132a52"/><rect x="41" y="11" width="5" height="1" fill="#0A1326"/><rect x="46" y="11" width="1" height="1" fill="#0D1B36"/><rect x="47" y="11" width="3" height="1" fill="#F7B544"/><rect x="50" y="11" width="1" height="1" fill="#0D1B36"/><rect x="51" y="11" width="2" height="1" fill="#0A1326"/><rect x="54" y="11" width="1" height="1" fill="#0D1B36"/><rect x="55" y="11" width="3" height="1" fill="#F7B544"/><rect x="58" y="11" width="1" height="1" fill="#0D1B36"/><rect x="59" y="11" width="2" height="1" fill="#0A1326"/><rect x="0" y="12" width="1" height="1" fill="#0D1B36"/><rect x="1" y="12" width="3" height="1" fill="#DCCBA9"/><rect x="4" y="12" width="1" height="1" fill="#0D1B36"/><rect x="5" y="12" width="2" height="1" fill="#0A1326"/><rect x="7" y="12" width="1" height="1" fill="#0D1B36"/><rect x="8" y="12" width="3" height="1" fill="#DCCBA9"/><rect x="11" y="12" width="1" height="1" fill="#0D1B36"/><rect x="12" y="12" width="3" height="1" fill="#DCCBA9"/><rect x="15" y="12" width="4" height="1" fill="#0D1B36"/><rect x="19" y="12" width="2" height="1" fill="#DCCBA9"/><rect x="21" y="12" width="1" height="1" fill="#0D1B36"/><rect x="22" y="12" width="3" height="1" fill="#DCCBA9"/><rect x="25" y="12" width="1" height="1" fill="#0D1B36"/><rect x="26" y="12" width="1" height="1" fill="#0A1326"/><rect x="27" y="12" width="1" height="1" fill="#0D1B36"/><rect x="28" y="12" width="3" height="1" fill="#DCCBA9"/><rect x="31" y="12" width="1" height="1" fill="#0D1B36"/><rect x="32" y="12" width="1" height="1" fill="#0A1326"/><rect x="33" y="12" width="1" height="1" fill="#0D1B36"/><rect x="34" y="12" width="3" height="1" fill="#DCCBA9"/><rect x="37" y="12" width="1" height="1" fill="#0D1B36"/><rect x="38" y="12" width="1" height="1" fill="#0A1326"/><rect x="41" y="12" width="5" height="1" fill="#0A1326"/><rect x="46" y="12" width="1" height="1" fill="#0D1B36"/><rect x="47" y="12" width="3" height="1" fill="#D9821F"/><rect x="50" y="12" width="1" height="1" fill="#0D1B36"/><rect x="51" y="12" width="2" height="1" fill="#0A1326"/><rect x="54" y="12" width="1" height="1" fill="#0D1B36"/><rect x="55" y="12" width="3" height="1" fill="#D9821F"/><rect x="58" y="12" width="1" height="1" fill="#0D1B36"/><rect x="59" y="12" width="2" height="1" fill="#0A1326"/><rect x="0" y="13" width="1" height="1" fill="#0D1B36"/><rect x="1" y="13" width="3" height="1" fill="#DCCBA9"/><rect x="4" y="13" width="1" height="1" fill="#0D1B36"/><rect x="5" y="13" width="1" height="1" fill="#0A1326"/><rect x="7" y="13" width="1" height="1" fill="#0D1B36"/><rect x="8" y="13" width="3" height="1" fill="#DCCBA9"/><rect x="11" y="13" width="2" height="1" fill="#0D1B36"/><rect x="13" y="13" width="8" height="1" fill="#DCCBA9"/><rect x="21" y="13" width="1" height="1" fill="#0D1B36"/><rect x="22" y="13" width="3" height="1" fill="#DCCBA9"/><rect x="25" y="13" width="1" height="1" fill="#0D1B36"/><rect x="26" y="13" width="1" height="1" fill="#0A1326"/><rect x="27" y="13" width="1" height="1" fill="#0D1B36"/><rect x="28" y="13" width="3" height="1" fill="#DCCBA9"/><rect x="31" y="13" width="1" height="1" fill="#0D1B36"/><rect x="32" y="13" width="1" height="1" fill="#0A1326"/><rect x="33" y="13" width="1" height="1" fill="#0D1B36"/><rect x="34" y="13" width="3" height="1" fill="#DCCBA9"/><rect x="37" y="13" width="1" height="1" fill="#0D1B36"/><rect x="38" y="13" width="1" height="1" fill="#0A1326"/><rect x="46" y="13" width="1" height="1" fill="#0D1B36"/><rect x="47" y="13" width="3" height="1" fill="#D9821F"/><rect x="50" y="13" width="1" height="1" fill="#0D1B36"/><rect x="51" y="13" width="1" height="1" fill="#0A1326"/><rect x="54" y="13" width="1" height="1" fill="#0D1B36"/><rect x="55" y="13" width="3" height="1" fill="#D9821F"/><rect x="58" y="13" width="1" height="1" fill="#0D1B36"/><rect x="59" y="13" width="1" height="1" fill="#0A1326"/><rect x="0" y="14" width="1" height="1" fill="#0D1B36"/><rect x="1" y="14" width="3" height="1" fill="#DCCBA9"/><rect x="4" y="14" width="1" height="1" fill="#0D1B36"/><rect x="5" y="14" width="1" height="1" fill="#0A1326"/><rect x="7" y="14" width="1" height="1" fill="#0D1B36"/><rect x="8" y="14" width="3" height="1" fill="#DCCBA9"/><rect x="11" y="14" width="3" height="1" fill="#0D1B36"/><rect x="14" y="14" width="6" height="1" fill="#DCCBA9"/><rect x="20" y="14" width="2" height="1" fill="#0D1B36"/><rect x="22" y="14" width="3" height="1" fill="#DCCBA9"/><rect x="25" y="14" width="1" height="1" fill="#0D1B36"/><rect x="26" y="14" width="1" height="1" fill="#0A1326"/><rect x="27" y="14" width="1" height="1" fill="#0D1B36"/><rect x="28" y="14" width="3" height="1" fill="#DCCBA9"/><rect x="31" y="14" width="1" height="1" fill="#0D1B36"/><rect x="32" y="14" width="1" height="1" fill="#0A1326"/><rect x="33" y="14" width="1" height="1" fill="#0D1B36"/><rect x="34" y="14" width="3" height="1" fill="#DCCBA9"/><rect x="37" y="14" width="1" height="1" fill="#0D1B36"/><rect x="38" y="14" width="1" height="1" fill="#0A1326"/><rect x="46" y="14" width="1" height="1" fill="#0D1B36"/><rect x="47" y="14" width="3" height="1" fill="#D9821F"/><rect x="50" y="14" width="1" height="1" fill="#0D1B36"/><rect x="51" y="14" width="1" height="1" fill="#0A1326"/><rect x="54" y="14" width="1" height="1" fill="#0D1B36"/><rect x="55" y="14" width="3" height="1" fill="#D9821F"/><rect x="58" y="14" width="1" height="1" fill="#0D1B36"/><rect x="59" y="14" width="1" height="1" fill="#0A1326"/><rect x="0" y="15" width="5" height="1" fill="#0D1B36"/><rect x="5" y="15" width="1" height="1" fill="#0A1326"/><rect x="7" y="15" width="5" height="1" fill="#0D1B36"/><rect x="12" y="15" width="1" height="1" fill="#0A1326"/><rect x="13" y="15" width="13" height="1" fill="#0D1B36"/><rect x="26" y="15" width="1" height="1" fill="#0A1326"/><rect x="27" y="15" width="5" height="1" fill="#0D1B36"/><rect x="32" y="15" width="1" height="1" fill="#0A1326"/><rect x="33" y="15" width="5" height="1" fill="#0D1B36"/><rect x="38" y="15" width="1" height="1" fill="#0A1326"/><rect x="46" y="15" width="5" height="1" fill="#0D1B36"/><rect x="51" y="15" width="1" height="1" fill="#0A1326"/><rect x="54" y="15" width="5" height="1" fill="#0D1B36"/><rect x="59" y="15" width="1" height="1" fill="#0A1326"/><rect x="0" y="16" width="1" height="1" fill="#132a52"/><rect x="1" y="16" width="5" height="1" fill="#0A1326"/><rect x="7" y="16" width="1" height="1" fill="#132a52"/><rect x="8" y="16" width="19" height="1" fill="#0A1326"/><rect x="27" y="16" width="1" height="1" fill="#132a52"/><rect x="28" y="16" width="5" height="1" fill="#0A1326"/><rect x="33" y="16" width="1" height="1" fill="#132a52"/><rect x="34" y="16" width="5" height="1" fill="#0A1326"/><rect x="46" y="16" width="1" height="1" fill="#132a52"/><rect x="47" y="16" width="5" height="1" fill="#0A1326"/><rect x="54" y="16" width="1" height="1" fill="#132a52"/><rect x="55" y="16" width="5" height="1" fill="#0A1326"/><rect x="1" y="17" width="5" height="1" fill="#0A1326"/><rect x="8" y="17" width="5" height="1" fill="#0A1326"/><rect x="14" y="17" width="13" height="1" fill="#0A1326"/><rect x="28" y="17" width="5" height="1" fill="#0A1326"/><rect x="34" y="17" width="5" height="1" fill="#0A1326"/><rect x="47" y="17" width="5" height="1" fill="#0A1326"/><rect x="55" y="17" width="5" height="1" fill="#0A1326"/></svg></h1><span class="sub-t">một game phiêu lưu pixel 2D</span></div><span class="rib" aria-hidden="true">vào hẻm »</span></div></div>
+<p class="say">Hôm nay bạn rời Hẻm 47. Ghé chào hàng xóm lần cuối nha!</p>
+<div class="btns"><a class="btn" href="#tham-gia" data-reg-link data-reg-open="Đăng ký tham gia">Sắp mở đăng ký</a><a class="btn alt" href="#gioi-thieu">Giới thiệu dự án</a></div>
+</div>
+<button class="snd" id="snd" type="button" aria-pressed="false"><span class="ic" aria-hidden="true"><i></i><i></i><i></i></span><span class="lb">Bật tiếng hẻm</span></button>
+</header>
+
+<main class="alley-main">
+<section class="band intro" id="gioi-thieu">
+<div class="wrap">
+<div class="tag"><h2>Giới thiệu</h2></div>
+<div class="topic">
+<span class="k">Dự án nghiên cứu</span>
+<h3 class="big">Một trò chơi, một bí mật nhỏ</h3>
+<p class="sub"><strong>Hẻm 47</strong> là trò chơi được nhóm phát triển nhằm phục vụ một nghiên cứu. Chủ đề nghiên cứu sẽ được bật mí sau khi bạn hoàn thành trò chơi, để bạn có thể trải nghiệm một cách tự nhiên và chân thực nhất.</p>
+</div>
+<div class="dlg"><img class="px" src="img/port_player_f_binh-thuong.png" alt="Chân dung nhân vật chính"><span class="spk">Bạn</span>
+<p>Nghiên cứu về cái gì vậy ta? Thôi kệ, cứ chơi trước đã, chơi xong kiểu gì cũng được kể cho nghe!</p></div>
+<ul class="feat" aria-label="Điểm nổi bật của trò chơi"><li style="--c:#D45336;--i:0">Pixel art 2D</li><li style="--c:#1D4E89;--i:1">Một con hẻm Sài Gòn</li><li style="--c:#E59838;--i:2">Buổi sáng cuối ở hẻm</li></ul>
+<div class="duo">
+<article class="card2"><span class="card-note" aria-hidden="true">GHI CHÚ</span><h3>Về trò chơi</h3>
+<p>Hẻm 47 là một game phiêu lưu 2D pixel art. Sau bốn năm ở trọ, bạn dọn vali chuẩn bị rời con hẻm nhỏ, nơi ai cũng biết mặt nhau.</p>
+<div class="cast px" id="cast"></div></article>
+<article class="card2"><h3>Về nghiên cứu</h3>
+<p>Hẻm 47 là một phần trong dự án nghiên cứu của nhóm. Để kết quả khách quan, nhóm chưa bật mí đề tài trước. Việc của bạn rất đơn giản:</p>
+<ul class="chips"><li style="--c:#8fc4bd">Làm khảo sát ngắn trước buổi chơi</li><li style="--c:#D45336">Chơi Hẻm 47 theo cách của bạn</li><li style="--c:#1D4E89">Trả lời bảng hỏi sau khi chơi</li><li style="--c:#E59838">Nghe nhóm kể về đề tài khi đã xong</li></ul></article>
+</div>
+<div class="team"><h3>Nhóm thực hiện</h3><div class="crew" id="crew"></div></div>
+</div></section>
+
+<section class="band street-band" id="hang-xom">
+<div class="wrap" id="nhan-vat">
+<div class="tag"><h2>Giới thiệu nhân vật</h2></div>
+<p class="lead">Mỗi nhà một người, mỗi người một câu chuyện riêng.</p>
+<div class="framed"><div class="street px" id="street"></div></div>
+</div></section>
+
+<section class="band" id="boi-canh">
+<div class="wrap">
+<div class="tag"><h2>Bối cảnh</h2></div>
+<p class="lead">Sáng 30/4, một con hẻm nhỏ ở Sài Gòn. Người ta về quê nghỉ lễ gần hết, cờ treo trên dây điện, loa phường vọng từ xa. Chị Mai hẹn bạn 8 giờ ở cổng hẻm để trả chìa khóa, còn đường ra thì phải đi ngang nhà từng người.</p>
+<ul class="bc-meta"><li>Sài Gòn, sáng 30/4</li><li>4 chặng, 15-18 phút</li><li>Không tính đúng sai</li></ul>
+<ol class="bc-cards">
+<li class="bc-card px"><figure><img src="img/scene/ch1.png" width="320" height="180" alt="Dãy phòng trọ đánh số, dây phơi đồ trước sân" loading="lazy" decoding="async"><figcaption class="bc-no">Chặng 1</figcaption></figure>
+<h3>Dãy phòng và sân phơi</h3><p>Phòng 7 cuối dãy là chỗ bạn ở suốt bốn năm. Dây phơi lạch cạch, quạt máy nhà ai đó vẫn còn quay.</p></li>
+<li class="bc-card px"><figure><img src="img/scene/ch2.png" width="320" height="180" alt="Quán nhỏ giữa hẻm, đèn lồng giăng dưới trời chiều" loading="lazy" decoding="async"><figcaption class="bc-no">Chặng 2</figcaption></figure>
+<h3>Quán giữa hẻm</h3><p>Quán tạp hóa kiêm cà phê của bác Tám, có từ ngày đầu có hẻm. TV đang chiếu lễ, bác ngồi phe phẩy quạt nan.</p></li>
+<li class="bc-card px"><figure><img src="img/scene/ch3.png" width="320" height="180" alt="Khúc hẻm cụt yên tĩnh, mái tôn và tường cũ" loading="lazy" decoding="async"><figcaption class="bc-no">Chặng 3</figcaption></figure>
+<h3>Khúc hẻm cụt</h3><p>Khúc hẻm khuất, yên hẳn. Mèo hẻm nằm phơi nắng trên mái tôn.</p></li>
+<li class="bc-card px"><figure><img src="img/scene/ch4.png" width="320" height="180" alt="Cổng sắt đầu hẻm 47, cờ dây giăng ngang" loading="lazy" decoding="async"><figcaption class="bc-no">Chặng 4</figcaption></figure>
+<h3>Đầu hẻm</h3><p>Cổng sắt đầu hẻm, tiếng xe ngoài đường lớn rõ dần. Tới đây rồi thì chỉ còn một việc: nói lời tạm biệt.</p></li>
+</ol>
+</div>
+<div class="bc-road" aria-hidden="true"><svg class="bc-wind bc-wind-lg" viewBox="0 0 384 51" data-ledge="21" data-ground="50"><image href="img/wall-ledge.png" width="384" height="51"/><path class="bc-path" d="M-24 22 L408 22" fill="none"/><g class="bc-prints"></g><g class="bc-pot" data-x="34" data-kind="0" transform="translate(34 21)"><svg x="-7" y="-13" width="14" height="14" viewBox="0 0 14 14"><image href="img/pots.png" width="70" height="14"/></svg></g><g class="bc-pot" data-x="70" data-kind="3" transform="translate(70 21)"><svg x="-7" y="-13" width="14" height="14" viewBox="42 0 14 14"><image href="img/pots.png" width="70" height="14"/></svg></g><g class="bc-pot" data-x="118" data-kind="1" transform="translate(118 21)"><svg x="-7" y="-13" width="14" height="14" viewBox="14 0 14 14"><image href="img/pots.png" width="70" height="14"/></svg></g><g class="bc-pot" data-x="150" data-kind="2" transform="translate(150 21)"><svg x="-7" y="-13" width="14" height="14" viewBox="28 0 14 14"><image href="img/pots.png" width="70" height="14"/></svg></g><g class="bc-pot" data-x="206" data-kind="0" transform="translate(206 21)"><svg x="-7" y="-13" width="14" height="14" viewBox="0 0 14 14"><image href="img/pots.png" width="70" height="14"/></svg></g><g class="bc-pot" data-x="246" data-kind="3" transform="translate(246 21)"><svg x="-7" y="-13" width="14" height="14" viewBox="42 0 14 14"><image href="img/pots.png" width="70" height="14"/></svg></g><g class="bc-pot" data-x="292" data-kind="1" transform="translate(292 21)"><svg x="-7" y="-13" width="14" height="14" viewBox="14 0 14 14"><image href="img/pots.png" width="70" height="14"/></svg></g><g class="bc-pot" data-x="340" data-kind="2" transform="translate(340 21)"><svg x="-7" y="-13" width="14" height="14" viewBox="28 0 14 14"><image href="img/pots.png" width="70" height="14"/></svg></g><g class="bc-pot" data-x="364" data-kind="0" transform="translate(364 21)"><svg x="-7" y="-13" width="14" height="14" viewBox="0 0 14 14"><image href="img/pots.png" width="70" height="14"/></svg></g><g class="bc-cat" data-sitdx="0" transform="translate(-30 0)"><svg x="-10" y="-17" width="20" height="18" viewBox="0 18 20 18"><image href="img/cat-calico.png" width="80" height="72"/></svg></g></svg><svg class="bc-wind bc-wind-sm" viewBox="0 0 96 51" data-ledge="21" data-ground="50"><image href="img/wall-ledge-sm.png" width="96" height="51"/><path class="bc-path" d="M-24 22 L120 22" fill="none"/><g class="bc-prints"></g><g class="bc-pot" data-x="30" data-kind="2" transform="translate(30 21)"><svg x="-7" y="-13" width="14" height="14" viewBox="28 0 14 14"><image href="img/pots.png" width="70" height="14"/></svg></g><g class="bc-pot" data-x="66" data-kind="0" transform="translate(66 21)"><svg x="-7" y="-13" width="14" height="14" viewBox="0 0 14 14"><image href="img/pots.png" width="70" height="14"/></svg></g><g class="bc-cat" data-sitdx="0" transform="translate(-30 0)"><svg x="-10" y="-17" width="20" height="18" viewBox="0 18 20 18"><image href="img/cat-calico.png" width="80" height="72"/></svg></g></svg></div>
+</section>
+
+<dialog class="resident" id="resident" aria-labelledby="resident-name">
+<button class="lightbox-close" id="resident-close" type="button" aria-label="Đóng thẻ cư trú">x</button>
+<article class="res-card">
+<header class="res-head"><span>Thẻ cư trú</span></header>
+<div class="res-body">
+<div class="res-side"><div class="res-photo-wrap"><div class="res-photo" id="resident-photo"></div><span class="res-stamp" id="resident-stamp" aria-hidden="true">Hẻm 47</span></div><div class="res-side-links" id="resident-side-links"></div></div>
+<div class="res-info">
+<p class="res-label">Họ và tên</p><h2 id="resident-name"></h2>
+<p class="res-label res-role-label">Vai trò</p><p class="res-role" id="resident-role"></p>
+<ul class="res-tags" id="resident-tags"></ul>
+<dl class="res-facts" id="resident-facts"></dl>
+<div class="res-research" id="resident-research"></div>
+<div class="res-say" id="resident-say"><span class="res-say-name" id="resident-say-name"></span><p><span class="sr-only" id="resident-line-sr"></span><span id="resident-line" aria-hidden="true"></span></p></div>
+<p class="res-fav" id="resident-fav"></p>
+</div>
+</div>
+</article>
+<div class="res-nav"><button class="lightbox-nav" id="resident-prev" type="button" aria-label="Nhà trước">«</button><span id="resident-count"></span><button class="lightbox-nav" id="resident-next" type="button" aria-label="Nhà kế bên">»</button></div>
+</dialog>
+
+<section class="band" id="tham-gia">
+<div class="wrap">
+<div class="tag"><h2>Tham gia nghiên cứu</h2></div>
+<p class="lead" data-reg-open="Nhóm đang tìm người tham gia nghiên cứu cùng trò chơi Hẻm 47. Bạn đăng ký và làm khảo sát ngắn trên trang đăng ký của nhóm.">Nhóm sẽ sớm tìm người tham gia nghiên cứu cùng trò chơi Hẻm 47. Đăng ký chưa mở, nhóm sẽ thông báo trên trang này.</p>
+<div class="wallx">
+<article class="flyer"><span class="staple l" aria-hidden="true"></span><span class="staple r" aria-hidden="true"></span><span class="fold" aria-hidden="true"></span>
+<p class="ink-stamp"><small>đăng ký</small><span data-reg-open="đang mở">sắp mở</span></p>
+<h3>Tìm người tham gia</h3>
+<p class="fsub">nghiên cứu cùng trò chơi Hẻm 47</p>
+<ol class="steps">
+<li><b><img src="img/icon_step_email.png" width="36" height="36" alt="Bước 1:"></b><div><strong>Đăng ký và khảo sát</strong><span>1–2 tuần trước buổi chơi</span></div></li>
+<li><b><img src="img/icon_step_play.png" width="36" height="36" alt="Bước 2:"></b><div><strong>Chơi Hẻm 47</strong><span>Khoảng 15–18 phút</span></div></li>
+<li><b><img src="img/icon_step_survey.png" width="36" height="36" alt="Bước 3:"></b><div><strong>Bảng hỏi sau khi chơi</strong><span>Ngay sau buổi chơi</span></div></li>
+</ol>
+<dl class="facts">
+<dt>Ai</dt><dd>Từ 18 tuổi</dd>
+<dt>Chơi trên</dt><dd>Máy tính (Chrome, Edge, Firefox), không dùng điện thoại</dd>
+<dt>Tổng thời gian</dt><dd>Cập nhật sau buổi thí điểm</dd>
+</dl>
+<p class="fine">Bạn được giải thích về dữ liệu trước khi chơi, được biết đề tài ngay sau buổi chơi, và có thể dừng bất cứ lúc nào.</p>
+</article>
+<aside class="character-stage" aria-label="Lời nhắn từ Bác Tám">
+<div class="dialogue-box">
+<span class="dialogue-name">[ Bác Tám ]</span>
+<p class="dialogue-copy" data-reg-open="Tụi nhỏ mở đăng ký rồi đó con! Bấm nút bên dưới mà đăng ký nghen.">Tụi nhỏ còn đang chuẩn bị, chưa mở đăng ký đâu con. Ít bữa nữa ghé lại hẻm nghen!</p>
+<span class="dialogue-cursor" aria-hidden="true"></span>
+</div>
+<div class="stage-actions">
+<span class="btn big is-soon" aria-disabled="true" data-reg-link data-reg-open="Đăng ký tham gia">Sắp mở đăng ký</span>
+</div>
+<div class="character-art"><span class="character-shadow" aria-hidden="true"></span>
+<img class="waver" id="waver" src="img/char_tam_misc_fanwave_01.png" alt="Bác Tám ở Hẻm 47 phẩy quạt chào">
+</div>
+</aside>
+</div>
+</div></section>
+
+<section class="band shout" aria-label="Khẩu hiệu">
+<div class="wrap"><div class="row"><span class="tk" aria-hidden="true"></span><h2><a href="#end-cta">Kéo vali lên,<br>vào hẻm thôi!</a></h2><span class="tk r" aria-hidden="true"></span></div></div>
+<div class="road" aria-hidden="true"><div class="runner"><img class="bag" src="img/prop_vali_hong.png" alt=""><img id="runner" src="img/char_player_f_walk_01.png" alt=""></div></div>
+</section>
+</main>
+
+<section class="end px" id="hen-ban">
+<div class="scene end-scene" aria-hidden="true">
+<div class="layer" data-s=".04" data-w="960" style="background-image:url(img/env_end_far_sunset_p0_sky_960x180.png)"></div>
+<div class="layer" data-s=".1" data-w="960" style="background-image:url(img/env_end_far_sunset_p1_clouds_960x180.png)"></div>
+<div class="layer" data-s=".18" data-w="960" style="background-image:url(img/env_end_far_sunset_p2_skyline_far_960x180.png)"></div>
+<div class="layer" data-s=".3" data-w="960" style="background-image:url(img/env_end_far_sunset_p3_skyline_near_960x180.png)"></div>
+<div class="layer" data-s=".5" data-w="960" style="background-image:url(img/env_end_far_sunset_p4_houses_960x180.png)"></div>
+<div class="layer" data-s=".75" data-w="960" style="background-image:url(img/env_end_far_sunset_p5_trees_960x180.png)"></div>
+</div>
+<div class="box">
+<h2>Hẹn bạn ở Hẻm 47</h2>
+<p>Hẻm 47 đang được hoàn thiện. Toàn bộ hình ảnh trên trang là pixel art trong game.</p>
+<a class="btn" id="end-cta" href="#top">Quay lại đầu hẻm</a>
+</div>
+</section>
+
+<div class="ticker px" aria-label="Liên hệ: hem47game@gmail.com"><div class="track" id="track"></div></div>
+
+<footer>© 2026 Nhóm thực hiện Hẻm 47</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

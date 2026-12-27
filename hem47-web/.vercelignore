@@ -1,0 +1,13 @@
+# local tooling
+.claude
+.codacy
+.vercel
+# source art not used by the page
+assets
+img/hem47-sign-board.png
+img/hem47-sign-board-704.png
+# secret keepsakes: real data and pictures stay off the public site
+js/keepsakes.js
+img/env_closeup_*
+img/shadow
+.netlify
